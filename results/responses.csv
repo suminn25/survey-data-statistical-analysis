@@ -1,0 +1,5 @@
+﻿item,group,total,valid,missing,mean
+support,0,316,295,21,0.5695
+support,1,324,304,20,0.7664
+worry_score,0,316,290,26,4.0655
+worry_score,1,324,301,23,4.3721
